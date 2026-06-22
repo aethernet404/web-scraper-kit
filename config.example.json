@@ -1,0 +1,13 @@
+{
+  "url": "https://example.com/products",
+  "targets": {
+    "title": {"tag": "h2", "class": "product-title"},
+    "price": {"tag": "span", "class": "price"}
+  },
+  "output": "json",
+  "output_file": "products.json",
+  "delay": 1,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (compatible; ScraperKit/1.0)"
+  }
+}
